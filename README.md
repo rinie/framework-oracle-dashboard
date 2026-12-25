@@ -3,6 +3,9 @@
 Observable Framework dashboard backed by DuckDB 1.5 + duckdb-oracle extension,
 using the duckdb-ui HTTP server as the query backend.
 
+The [quack](quack/) folder has a newer, separate version for DuckDB 2.0.1: history from
+Hive-partitioned Parquet files and only the latest day live, each through its own Quack server.
+
 ## Prerequisites
 
 - Node.js 20+
