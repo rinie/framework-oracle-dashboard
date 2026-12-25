@@ -1,0 +1,19 @@
+{
+  "name": "quack-dashboard",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26"
+  },
+  "scripts": {
+    "framework": "node scripts/install-framework.mjs",
+    "backend": "node --env-file-if-exists=.env backend/main.mjs",
+    "refresh": "node --env-file-if-exists=.env backend/refresh.mjs",
+    "dev": "observable preview",
+    "build": "observable build",
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "dependencies": {
+    "@duckdb/node-api": "2.0.1-r.2"
+  }
+}
